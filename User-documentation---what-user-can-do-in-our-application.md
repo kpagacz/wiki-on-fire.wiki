@@ -1,7 +1,6 @@
 # Connect to the application
 
-URL address: 	http://localhost:3000/
-
+URL address: 	https://ec2-3-70-202-40.eu-central-1.compute.amazonaws.com
 
 
 ***
