@@ -7,8 +7,6 @@ URL address: 	https://ec2-3-70-202-40.eu-central-1.compute.amazonaws.com
 An ordinary user of our application can perform such simple activities as create and remove an account, log in / log out, change password or email address.  
 The application gives feedback to user on the validity of their input e.g. information about the correct change of the password and email address, confirming before deleting the account and warning when passwords do not match.
 
-***
-
 ### Create account
 ![](https://github.com/kpagacz/wiki-on-fire/blob/wiki-images/wiki_images/1.PNG)
 
