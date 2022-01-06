@@ -1,9 +1,23 @@
 ### 1. Requirements for the devel environment
+* Express.js
+* Javascript
+* docker engine
+* docker-compose
+* login into Github Container Registry
+* ... ?
 
 ***
 
 ### 2. How to setup the devel environment
 
+### _How to build backend:_
+Run Powershell as administrator, navigate to the repository (folder giddy-banana) and run command:
+* npm run dev
+
+
+### _How to build frontend:_
+Run Powershell as administrator, navigate to the repository (folder frontend) and run command:
+* npm run serve
 
 ***
 ### 3. How to launch the devel environment
@@ -20,6 +34,16 @@ Run Powershell as administrator, navigate to the repository (folder frontend) an
 ***
 
 ### 4. What tools we use for development
+* Docker
+* Amazon Web Services
+* VSCode
+* Atom
+* MySQL Workbench
+* SQL Developer Data Modeler
+* Stoplight
+* Miro
+* Figma
+* ... ?
 
 ***
 
@@ -62,7 +86,7 @@ https://github.com/kpagacz/wiki-on-fire/projects/1
 * open a pull request by clicking the "Create pull request" button   
 
 ***
-### 8. Any guidelines we use for development
+### 8. Guidelines we use for development
 
 Naming of tasks on github:
    * [add] new feature
