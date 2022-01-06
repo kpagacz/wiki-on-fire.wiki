@@ -4,6 +4,10 @@
 
 ### 2. How to setup the devel environment
 
+
+***
+### 3. How to launch the devel environment
+
 ### _How to build backend:_
 Run Powershell as administrator, navigate to the repository (folder giddy-banana) and run command:
 * npm run dev
@@ -12,9 +16,6 @@ Run Powershell as administrator, navigate to the repository (folder giddy-banana
 ### _How to build frontend:_
 Run Powershell as administrator, navigate to the repository (folder frontend) and run command:
 * npm run serve
-
-***
-### 3. How to launch the devel environment
 
 ***
 
