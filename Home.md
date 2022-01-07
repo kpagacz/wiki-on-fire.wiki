@@ -10,4 +10,6 @@ If you were curious about the WoF AWS setup, then give the [AWS architecture pag
 
 We have prepared a number of [User stories](https://github.com/kpagacz/wiki-on-fire/wiki/User-stories) to strengthen our "Users first" approach to development.
 
+If you want to see a video presentation of our application, you can watch here: https://drive.google.com/file/d/1LfWdTZVBfect4BeleEFb86mSVGG71tH6/view
+
 And **don't forget**! Each major subdirectory in the repository hosts its own **README file** that contains useful information about its contents (e.g. [our backend README](https://github.com/kpagacz/wiki-on-fire/blob/main/giddy-banana/README.md)).
