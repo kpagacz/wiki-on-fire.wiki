@@ -149,6 +149,8 @@ In the future, we would also like to introduce a functionality that allows users
 * https://www.bezkoder.com/sequelize-associate-many-to-many/
 * https://dev.to/danoseun/how-to-edit-existing-model-in-sequelize-orm-4jie
 * https://jasonwatmore.com/post/2019/12/14/vuejs-nodejs-on-aws-how-to-deploy-a-mevn-stack-app-to-amazon-ec2
+* https://www.udemy.com/course/vuejs-2-the-complete-guide/
+* https://v3.vuejs.org/guide/introduction.html
 
 * "Modelowanie danych" - Sharon Allen
 * "Praktyczny kurs SQL. Wydanie II" - Danuta Mendrala, Marcin Szeliga
