@@ -10,7 +10,7 @@ We strive to adopt the `architecture as code` mindset fully; thus, we store as m
 * our EC2 instance, which hosts the backend and Nginx, is also not yet fully ported to YAML.
 
 ### Dealing with sensitive information
-All the sensitive information required for the application to run and the architecture components to interact with each other as stored are **GitHub secrets**. We have established **GitHub workflows** to configure the AWS architecture requiring sensitive information. You can look at [the docs workflow](https://github.com/kpagacz/wiki-on-fire/blob/main/.github/workflows/build-deploy-docs.yaml) to see an example of using GitHub secrets to manage authentication and authorization to AWS.
+All the sensitive information required for the application to run and the architecture components to interact with each other are stored as **GitHub secrets**. We have established **GitHub workflows** to configure the AWS architecture requiring sensitive information. You can look at [one of the workflows](https://github.com/kpagacz/wiki-on-fire/blob/main/.github/workflows/build-deploy-docs.yaml) to see an example of using GitHub secrets to manage authentication and authorization to AWS. If you want to know more about how we employ Github Workflows, visit our [Workflows Reamde](https://github.com/kpagacz/wiki-on-fire/tree/main/.github/workflows).
 
 ### Overall architecture
 The overall architecture is represented in the below graph. 
