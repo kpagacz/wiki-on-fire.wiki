@@ -4,52 +4,91 @@
 * docker engine
 * docker-compose
 * login into Github Container Registry
-* ... ?
+* nginx
+* Vue.js
+* Axios
+* Sequelize ORM
+
+Other requirements can be found in the files:
+* backend - https://github.com/kpagacz/wiki-on-fire/blob/main/giddy-banana/package.json
+* frontend - https://github.com/kpagacz/wiki-on-fire/blob/main/frontend/package.json
 
 ***
 
 ### 2. How to setup the devel environment
 
 ### _How to build backend:_
-Run Powershell as administrator, navigate to the repository (folder giddy-banana) and run command:
+Run any shell (for example Powershell) as administrator, navigate to the repository (directiry giddy-banana) and run command:
+* npm install
 * npm run dev
 
 
 ### _How to build frontend:_
-Run Powershell as administrator, navigate to the repository (folder frontend) and run command:
+Run any shell (for example Powershell) as administrator, navigate to the repository (directory frontend) and run command:
+* npm install
 * npm run serve
 
 ***
 ### 3. How to launch the devel environment
 
-### _How to build backend:_
-Run Powershell as administrator, navigate to the repository (folder giddy-banana) and run command:
+### _How to run backend:_
+Run any shell (for example Powershell) as administrator, navigate to the repository (directory giddy-banana) and run command:
+* npm install
 * npm run dev
 
 
-### _How to build frontend:_
-Run Powershell as administrator, navigate to the repository (folder frontend) and run command:
+### _How to run frontend:_
+Run any shell (for example Powershell) as administrator, navigate to the repository (directory frontend) and run command:
+* npm install
 * npm run serve
 
 ***
 
 ### 4. What tools we use for development
-* Docker
-* Amazon Web Services
-* VSCode
-* Atom
-* MySQL Workbench
-* SQL Developer Data Modeler
-* Stoplight
-* Miro
-* Figma
-* ... ?
+4.1. Source-code editors
+* **VSCode**
+* **Atom**
+
+
+
+
+4.2. Documentation + graphical presentation of the project plan
+* **Stoplight**    
+> _("a collaborative API design platform that integrates seamlessly into your existing workflows to enable all stakeholders working with APIs to be more productive")_
+* **Miro**        
+> _("Miro is the online collaborative whiteboard platform that enables distributed teams to work effectively together, from brainstorming with digital sticky notes to planning and managing agile workflows")_
+* **Figma**
+> _("Figma is an interface design application for team-based collaborative design projects")_
+
+
+
+
+4.3. Tools for working with database
+* **MySQL Workbench**
+> _("visual tool for database architects, developers, and DB Administrators")_
+* **SQL Developer Data Modeler**     
+> _("free graphical tool that enhances productivity and simplifies data modeling tasks")_
+
+
+
+
+4.4. Other
+* **Docker**
+> _("open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly")_
+* **Amazon Web Services** 
+> _(secure cloud services platform)_
+
 
 ***
 
-### 5. Where is the backlog
+### 5. Backlog
 
-https://github.com/kpagacz/wiki-on-fire/projects/1
+Link to backlog:
+https://github.com/kpagacz/wiki-on-fire/projects/1     
+
+   
+**Backlog refers to the list of functionalities that the product should contain.**
+In the backlog of our project we have information about "to do" tasks. These are tasks that each project participant can take to perform. Moreover, we have columns with tasks with high, medium and low priority. We can also move tasks to the current sprint and done column.
 ***
 
 ### 6. How to create an issue
@@ -63,7 +102,7 @@ https://github.com/kpagacz/wiki-on-fire/projects/1
 
 ![2](https://user-images.githubusercontent.com/80545933/148402415-8a61ca25-d8dc-475d-95d2-fe4cef74e4a8.PNG)
 
-* You can assign the issue to someone, add it to a project board, associate it with a milestone, or apply a label.
+* If you're a project collaborator, you can assign the issue to someone, add it to a project board, associate it with a milestone, or apply a label.
 
 ![3](https://user-images.githubusercontent.com/80545933/148402731-ee780487-80c2-4aa0-be5e-230af8479080.PNG)
 
@@ -80,7 +119,9 @@ https://github.com/kpagacz/wiki-on-fire/projects/1
 * you have to push your local changes   
   `$ git push -u origin <your_branch>`
 
-* once you push the changes to your repo, the "Compare & pull request" button will appear in GitHub. Click it.        
+* once you push the changes to your repo, the "Compare & pull request" button will appear in GitHub. Click it.    
+
+  (you can't create pull requests directly to a repo unless you are a collaborator)        
 ![5](https://user-images.githubusercontent.com/80545933/148418339-76bfe55c-452a-4d18-a9a8-0ac0370260fb.PNG)
 
 * open a pull request by clicking the "Create pull request" button   
@@ -88,7 +129,7 @@ https://github.com/kpagacz/wiki-on-fire/projects/1
 ***
 ### 8. Guidelines we use for development
 
-Naming of tasks on github:
+Suggestion for describing commits:
    * [add] new feature
    * [refactor] code change without changing functionality
    * [remove]
