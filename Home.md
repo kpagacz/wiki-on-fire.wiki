@@ -1,6 +1,6 @@
 ### Welcome to the wiki-on-fire wiki!
 
-If this is your first time visiting, it might be worthwhile to visit our Project overview page!
+If this is your first time visiting, it might be worthwhile to visit our [Project overview](https://github.com/kpagacz/wiki-on-fire/wiki/Project-Overview) page!
 
 If you are interested in a written description of what you can do as a user of WoF, head to the [User guide](https://github.com/kpagacz/wiki-on-fire/wiki/User-guide).
 
