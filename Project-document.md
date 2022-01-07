@@ -135,3 +135,14 @@ Suggestion for describing commits:
    * [remove]
    * [fix] fixing some problem
    * [change] change the current functionality
+
+
+      
+8.1. frontend
+* Style guide - https://www.figma.com/file/7s6au8x81kMz1EvimT8PTF/Team-project-Layouts?node-id=0%3A1
+* CSS class naming - http://getbem.com/introduction/?fbclid=IwAR3OeYKRmAt9cYV_tRjmNSfVKDdPFXieaQqAIOT3la2cdIUng9f_TD8vJ40
+
+
+8.2. backend
+* ESLint - _linting utility (formatting rules from_ `eslint-config-google`_)_
+* prettier configuration - _we use it to format code and docstring_
