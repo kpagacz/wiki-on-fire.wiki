@@ -10,5 +10,9 @@ WikiOnFire originates from the mind of the four students tasked with creating an
 We wanted our application to contact the outside world and the choice landed on Wikipedia. We decided we wanted our application to maintain dialogue with the Wikipedia API and show some data regarding it and the logical choice was to show - _so what are people interested in nowadays?_ 
 
 ## Architecture overview
-* We made a diagram with the application architecture that you can find here:   https://miro.com/app/board/uXjVOXSCZJY=/
+We made a diagram with the application architecture that you can find here: https://miro.com/app/board/uXjVOXSCZJY=/
+![architecture](https://user-images.githubusercontent.com/24480246/148620435-6fb9509c-97f8-4eef-a835-e9e0674e97e4.png)
+
+Above is strictly the application part. Besides that, we also have developed a system of two lambda functions and a DynamoDB table, which are responsible for downloading data from Wikipedia and passing them onto the RDS database. The below diagram outlines the communication between these resources:
+![Lambda architecture](https://user-images.githubusercontent.com/24480246/148620887-ee81e336-ec8b-4e5e-a530-7374711c5167.png)
 
