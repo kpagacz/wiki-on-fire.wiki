@@ -121,3 +121,26 @@ Suggestion for describing commits:
 8.2. backend
 * ESLint - _linting utility (formatting rules from_ `eslint-config-google`_)_
 * prettier configuration - _we use it to format code and docstring_
+
+
+
+***
+
+### 9. Short description of each piece of the application
+
+Wiki On Fire is an application that allows you to quickly and easily browse the hottest Wikipedia articles. With a minimalist and simple design, users can enjoy discovering interesting articles. To get the most visited, most edited articles, we communicate with the MediaWiki API. In addition to the basic activities related to managing the user's account (such as changing the password, email address, deleting and creating an account), user can also create and name "playlists" with favorite articles. It will also be possible to add "like it" and comments to each article. 
+In the future, we would also like to introduce a functionality that allows users to recommend the most interesting articles.
+
+### 10. Links to useful books and resources
+
+* https://docs.microsoft.com/pl-pl/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package
+* https://www.callicoder.com/node-js-express-mongodb-restful-crud-api-tutorial/
+* https://solutionchaser.com/proste-restowe-api-nodejs/
+* https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
+* https://www.bezkoder.com/sequelize-associate-many-to-many/
+* https://dev.to/danoseun/how-to-edit-existing-model-in-sequelize-orm-4jie
+* https://jasonwatmore.com/post/2019/12/14/vuejs-nodejs-on-aws-how-to-deploy-a-mevn-stack-app-to-amazon-ec2
+
+* "Modelowanie danych" - Sharon Allen
+* "Praktyczny kurs SQL. Wydanie II" - Danuta Mendrala, Marcin Szeliga
+
