@@ -1,7 +1,7 @@
 # The Wiki On Fire application
 Hi there!
 
-Wiki On Fire is a web application, which means it can be on the internet. It's awesome and it will allow you to explore the latest, hottest articles on https://en.wikipedia.org .
+Wiki On Fire is a web application, which means it can be found on the internet. It's awesome and it will allow you to explore the latest, hottest articles on https://en.wikipedia.org .
 
 # Connect to the application
 
