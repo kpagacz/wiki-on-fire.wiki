@@ -1,5 +1,5 @@
 ### Introduction
-We use Amazon AWS to host the architecture required for the application to run. This includes but is not limited to:
+We use Amazon AWS to host the production environment required for the application to run. This includes but is not limited to:
 * an **EC2 instance** to host the backend service and Nginx service hosting the static frontend files
 * an **Amazon RDS database** instance of a MySQL database for permanent storage
 * **AWS Lambda** functions which download data from [WikiMedia REST API](https://wikimedia.org/api/rest_v1/) daily and store them in a **DynamoDB** table, further process and then store in the RDS instance
