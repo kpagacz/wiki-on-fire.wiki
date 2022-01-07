@@ -106,7 +106,7 @@ This short guide reiterates steps included in the excellent [GitHub flow article
 * open a pull request by clicking the "Create pull request" button   
 
 ***
-### 8. Guidelines we use for development
+### 8. Code formatting and styling guides we use for development
 Suggestion for describing commits:
    * [add] new feature
    * [refactor] code change without changing functionality
