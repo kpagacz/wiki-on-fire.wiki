@@ -42,3 +42,6 @@ Another alley that we would like to explore is hosting the application as a comp
 
 ### Amazon RDS instance
 We use the Amazon RDS instance to store user data and to store processed information from `Wikimedia`. 
+
+### S3 Buckets
+We use Amazon S3 Buckets to host a part of the documentation. Specifically, the JSDocs documentation of the backend application is hosted in such a manner. Here is the address to the documentation: http://jsdocs-backend-wof.s3-website.eu-central-1.amazonaws.com/index.html
