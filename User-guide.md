@@ -41,3 +41,6 @@ The application gives feedback to users on the validity of their input e.g. info
 
 ### Remove account – confirm
 ![](https://github.com/kpagacz/wiki-on-fire/blob/main/wiki_images/10.PNG)
+
+### Video presentation
+https://drive.google.com/file/d/1LfWdTZVBfect4BeleEFb86mSVGG71tH6/view?usp=sharing
