@@ -64,7 +64,10 @@ Run any shell (for example Powershell) as administrator, navigate to the reposit
 > _(secure cloud services platform)_
 
 ***
-### 
+### Modifying the AWS architecture
+We use Amazon CloudFormation to store "Infrastructure as code" in the form of YAML files. Virtually the entirety of the application infrastructure is stored this way. For more information on how to start writing and modifying the resource, please refer to the exhaustive [Cloudformation documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html).
+
+We extensively and exclusively used this documentation to create our application stack. We found that the specific resource and property types pages extremely useful (https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html). For example, here is the documentation for a [VPC resource](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpc.html).
 
 ***
 ### Backlog
