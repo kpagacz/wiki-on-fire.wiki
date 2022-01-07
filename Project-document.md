@@ -1,21 +1,18 @@
-### 1. Requirements for the devel environment
-* Express.js
-* Javascript
-* docker engine
-* docker-compose
-* login into Github Container Registry
-* nginx
-* Vue.js
-* Axios
-* Sequelize ORM
+### 1. Project technological framework
+* [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - virtually the entirety of the application is written in Javascript
+* [Express.js](https://expressjs.com) - we use express.js in the backend application to service the client application HTML requests. 
+* [Docker](https://www.docker.com) and [docker-compose](https://docs.docker.com/compose/) - we use Docker container images to create a development environment and `docker compose` to orchestrate multiple containers.
+* [Nginx](https://www.nginx.com) - we use Nginx as an HTTP server. It hosts the static files of the frontend application and routes the communication between the frontend and the backend application.
+* [Vue.js](https://vuejs.org) - we use `Vue` as the framework of choice for creating a single page frontend application.
+* [Axios](https://github.com/axios/axios) - we use Axios as our HTTP client, helping us create and service HTTP requests.
+* [Sequelize](https://sequelize.org) - we use Sequelize as our Object-Relational Mapping framework. It helps us manage our data models and communicate with the SQL database.
 
-Other requirements can be found in the files:
+Other hard software dependencies can be found in the files:
 * backend - https://github.com/kpagacz/wiki-on-fire/blob/main/giddy-banana/package.json
 * frontend - https://github.com/kpagacz/wiki-on-fire/blob/main/frontend/package.json
 
 ***
-
-### 2. How to setup the devel environment
+### 2. How to set up the devel environment
 
 ### _How to build backend:_
 Run any shell (for example Powershell) as administrator, navigate to the repository (directiry giddy-banana) and run command:
@@ -43,15 +40,10 @@ Run any shell (for example Powershell) as administrator, navigate to the reposit
 * npm run serve
 
 ***
-
-### 4. What tools we use for development
+### 4. What tools do we use for the development
 4.1. Source-code editors
 * **VSCode**
 * **Atom**
-
-
-
-
 4.2. Documentation + graphical presentation of the project plan
 * **Stoplight**    
 > _("a collaborative API design platform that integrates seamlessly into your existing workflows to enable all stakeholders working with APIs to be more productive")_
@@ -59,36 +51,25 @@ Run any shell (for example Powershell) as administrator, navigate to the reposit
 > _("Miro is the online collaborative whiteboard platform that enables distributed teams to work effectively together, from brainstorming with digital sticky notes to planning and managing agile workflows")_
 * **Figma**
 > _("Figma is an interface design application for team-based collaborative design projects")_
-
-
-
-
 4.3. Tools for working with database
 * **MySQL Workbench**
 > _("visual tool for database architects, developers, and DB Administrators")_
 * **SQL Developer Data Modeler**     
 > _("free graphical tool that enhances productivity and simplifies data modeling tasks")_
-
-
-
-
 4.4. Other
 * **Docker**
 > _("open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly")_
 * **Amazon Web Services** 
 > _(secure cloud services platform)_
 
-
 ***
-
 ### 5. Backlog
 
-Link to backlog:
+Link to the backlog:
 https://github.com/kpagacz/wiki-on-fire/projects/1     
 
-   
 **Backlog refers to the list of functionalities that the product should contain.**
-In the backlog of our project we have information about "to do" tasks. These are tasks that each project participant can take to perform. Moreover, we have columns with tasks with high, medium and low priority. We can also move tasks to the current sprint and done column.
+In the backlog of our project, we have information about "to do" tasks. These are tasks that each project participant can take to perform. Moreover, we have columns with tasks with high, medium and low priority. We can also move tasks to the current sprint and done column.
 ***
 
 ### 6. How to create an issue
@@ -113,36 +94,28 @@ In the backlog of our project we have information about "to do" tasks. These are
 
 ***
 ### 7. How to create a pull request
+This short guide reiterates steps included in the excellent [GitHub flow article](https://docs.github.com/en/get-started/quickstart/github-flow#following-github-flow). You can first read the article and then come back here to make sure you understand all the steps.
+* [create a fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) of this repository and a new branch on your fork
 * being on your branch you have to commit the changes   
   `$ git commit -m "Adding a test file to <your_branch>"`
-
 * you have to push your local changes   
   `$ git push -u origin <your_branch>`
-
 * once you push the changes to your repo, the "Compare & pull request" button will appear in GitHub. Click it.    
-
   (you can't create pull requests directly to a repo unless you are a collaborator)        
 ![5](https://user-images.githubusercontent.com/80545933/148418339-76bfe55c-452a-4d18-a9a8-0ac0370260fb.PNG)
-
 * open a pull request by clicking the "Create pull request" button   
 
 ***
 ### 8. Guidelines we use for development
-
 Suggestion for describing commits:
    * [add] new feature
    * [refactor] code change without changing functionality
    * [remove]
    * [fix] fixing some problem
    * [change] change the current functionality
-
-
-      
 8.1. frontend
 * Style guide - https://www.figma.com/file/7s6au8x81kMz1EvimT8PTF/Team-project-Layouts?node-id=0%3A1
 * CSS class naming - http://getbem.com/introduction/?fbclid=IwAR3OeYKRmAt9cYV_tRjmNSfVKDdPFXieaQqAIOT3la2cdIUng9f_TD8vJ40
-
-
 8.2. backend
 * ESLint - _linting utility (formatting rules from_ `eslint-config-google`_)_
 * prettier configuration - _we use it to format code and docstring_
