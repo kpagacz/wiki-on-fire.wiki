@@ -69,6 +69,8 @@ We use Amazon CloudFormation to store "Infrastructure as code" in the form of YA
 
 We extensively and exclusively used this documentation to create our application stack. We found that the specific resource and property types pages extremely useful (https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html). For example, here is the documentation for a [VPC resource](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpc.html).
 
+Please refer to the [wiki page about our AWS architecture](https://github.com/kpagacz/wiki-on-fire/wiki/Amazon-AWS-architecture) if you want to know more about the specifics of the WoF setup.
+
 ***
 ### Backlog
 
