@@ -15,13 +15,13 @@ Other hard software dependencies can be found in the files:
 ***
 ### How to set up the devel environment
 
-### _How to build backend:_
+#### _How to build backend:_
 Run any shell (for example Powershell) as administrator, navigate to the repository (directiry giddy-banana) and run command:
 * npm install
 * npm run dev
 
 
-### _How to build frontend:_
+#### _How to build frontend:_
 Run any shell (for example Powershell) as administrator, navigate to the repository (directory frontend) and run command:
 * npm install
 * npm run serve
@@ -29,13 +29,13 @@ Run any shell (for example Powershell) as administrator, navigate to the reposit
 ***
 ### How to launch the devel environment
 
-### _How to run backend:_
+#### _How to run backend:_
 Run any shell (for example Powershell) as administrator, navigate to the repository (directory giddy-banana) and run command:
 * npm install
 * npm run dev
 
 
-### _How to run frontend:_
+#### _How to run frontend:_
 Run any shell (for example Powershell) as administrator, navigate to the repository (directory frontend) and run command:
 * npm install
 * npm run serve
