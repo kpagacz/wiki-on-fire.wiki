@@ -37,3 +37,6 @@ Lambdas and EventBridge triggers were a perfect fit for these tasks.
 A single EC2 instance runs the entirety of our application. The decision to limit ourselves to a single instance was motivated by almost non-existent traffic that our application will get. If we were to service a larger audience in multiple regions, then we certainly would have moved to a sharded architecture with scalable clusters but for this student project, a single instance was more than enough. Additionally, we didn't want to pay any money for this and Amazon did not offer any free tier clusters at the time of finishing this project.
 
 Another alley that we would like to explore is hosting the application as a composition of docker images that we would host on Amazon [Elastic Container Service](https://aws.amazon.com/ecs/) but we didn't find time to make this happen and it wasn't a priority for us.
+
+### Amazon RDS instance
+We use the Amazon RDS instance to store user data and to store processed information from `Wikimedia`. 
