@@ -1,4 +1,4 @@
-### 1. Project technological framework
+### 1. WoF technological stack
 * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - virtually the entirety of the application is written in Javascript
 * [Express.js](https://expressjs.com) - we use express.js in the backend application to service the client application HTML requests. 
 * [Docker](https://www.docker.com) and [docker-compose](https://docs.docker.com/compose/) - we use Docker container images to create a development environment and `docker compose` to orchestrate multiple containers.
