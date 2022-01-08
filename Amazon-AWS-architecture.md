@@ -5,7 +5,7 @@ We use Amazon AWS to host the production environment required for the applicatio
 * **AWS Lambda** functions which download data from [WikiMedia REST API](https://wikimedia.org/api/rest_v1/) daily and store them in a **DynamoDB** table, further process and then store in the RDS instance
 * **S3 storage** for hosting static HTML documentation.
 
-We strive to adopt the `architecture as code` mindset fully; thus, we store as many architecture components as **Cloudformation** YAML files, which can be used to bootstrap our application. There are some exceptions to this rule of storing architecture as code, notably:
+We strive to adopt the `Infrastructure as code` mindset fully; thus, we store as many architecture components as **Cloudformation** YAML files, which can be used to bootstrap our application. There are some exceptions to this rule of storing architecture as code, notably:
 * we don't store any sensitive information inside the YAML, such as passwords, user names, etc.
 * our EC2 instance, which hosts the backend and Nginx, is also not yet fully ported to YAML.
 
