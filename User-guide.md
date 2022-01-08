@@ -43,4 +43,5 @@ The application gives feedback to users on the validity of their input e.g. info
 ![](https://github.com/kpagacz/wiki-on-fire/blob/main/wiki_images/10.PNG)
 
 ### Video presentation
+We have recorded a video presentation of the application, which you can watch to see the application in action!
 https://drive.google.com/file/d/1LfWdTZVBfect4BeleEFb86mSVGG71tH6/view?usp=sharing
