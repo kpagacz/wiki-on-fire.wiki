@@ -16,4 +16,16 @@ If you want to replicate the WoF architecture, upload the YAML files in order:
 4. The AWS Lambda functions last
 
 ### Configuring the Lambdas
-The Lambda processing new items in the DynamoDB table for now needs a manual update to its environment variables.
+The Lambda processing new items in the DynamoDB table, for now, needs a manual update to its environment variables.
+
+### Setting up the frontend application
+Head to the [frontend README](https://github.com/kpagacz/wiki-on-fire/tree/main/frontend) for instructions on how to build the application for production.
+
+### Setting up the Nginx server
+Head to the [our nginx setup README](https://github.com/kpagacz/wiki-on-fire/tree/main/nginx-config) for more information on how to setup the Nginx service.
+
+### Setting up the backend server
+The [backend README](https://github.com/kpagacz/wiki-on-fire/tree/main/giddy-banana) holds directions for launching the production version of the backend application. In short, the process boils down to exporting 5 environment variables and running a `PM2` daemon. We use a bash script to perform these tasks.
+
+### Seeding the DynamoDB table
+Wiki On Fire uses a Github Workflow to seed the DynamoDB with the latest information from Wikipedia. This is a one-time process give the initially launched application some information to show.
