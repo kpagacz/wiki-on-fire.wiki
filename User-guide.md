@@ -1,15 +1,15 @@
 # The Wiki On Fire application
 Hi there!
 
-Wiki On Fire is a web application, which means it can be found on the internet. It's awesome and it will allow you to explore the latest, hottest articles on https://en.wikipedia.org .
+Wiki On Fire is a web application, which means it can be found on the internet. It's awesome and it will allow you to explore the latest, hottest articles on https://en.wikipedia.org.
 
 # Connect to the application
 
-URL address: 	https://ec2-3-70-202-40.eu-central-1.compute.amazonaws.com
+URL address: https://ec2-18-198-114-226.eu-central-1.compute.amazonaws.com
 
 ***
 # What user can do in our application?
-An ordinary user of our application can perform such simple activities as create and remove an account, log in / log out, change password or email address.  
+An ordinary user of our application can perform such simple activities as creating and removing an account, log in / log out, change the password or email address.  
 The application gives feedback to users on the validity of their input e.g. information about the correct change of the password and email address, confirming before deleting the account and warning when passwords do not match.
 
 ### Create account
