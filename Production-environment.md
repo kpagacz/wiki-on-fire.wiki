@@ -16,7 +16,10 @@ If you want to replicate the WoF architecture, upload the YAML files in order:
 4. The AWS Lambda functions last
 
 ### Configuring the Lambdas
-The Lambda processing new items in the DynamoDB table, for now, needs a manual update to its environment variables.
+The Lambda processing new items in the DynamoDB table, for now, needs a manual update to its environment variables. The process we follow to correctly set up the Lambdas has a number of steps:
+1. Set up the Cloudformation YAML files with the Lambdas
+2. Update the Github Secrets with the latest configuration of the Amazon RDS instance
+3. Dispatch the workflows updating the AWS Lambdas manually (they update the code and configure the environmental variables)
 
 ### Setting up the frontend application
 Head to the [frontend README](https://github.com/kpagacz/wiki-on-fire/tree/main/frontend) for instructions on how to build the application for production.
