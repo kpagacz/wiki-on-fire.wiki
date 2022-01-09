@@ -28,4 +28,4 @@ Head to the [our nginx setup README](https://github.com/kpagacz/wiki-on-fire/tre
 The [backend README](https://github.com/kpagacz/wiki-on-fire/tree/main/giddy-banana) holds directions for launching the production version of the backend application. In short, the process boils down to exporting 5 environment variables and running a `PM2` daemon. We use a bash script to perform these tasks.
 
 ### Seeding the DynamoDB table
-Wiki On Fire uses a Github Workflow to seed the DynamoDB with the latest information from Wikipedia. This is a one-time process give the initially launched application some information to show.
+Wiki On Fire uses a Github Workflow to seed the DynamoDB with the latest information from Wikipedia. This is a one-time process to give the initially launched application some information to show.
