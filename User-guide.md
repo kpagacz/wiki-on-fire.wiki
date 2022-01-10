@@ -5,7 +5,7 @@ Wiki On Fire is a web application, which means it can be found on the internet. 
 
 # Connect to the application
 
-URL address: https://ec2-18-198-114-226.eu-central-1.compute.amazonaws.com
+URL address: http://ec2-18-198-114-226.eu-central-1.compute.amazonaws.com
 
 ***
 # What user can do in our application?
