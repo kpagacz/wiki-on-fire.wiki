@@ -138,10 +138,12 @@ Suggestion for describing commits:
 ### Short description of each piece of the application
 
 Wiki On Fire is an application that allows you to quickly and easily browse the hottest Wikipedia articles. With a minimalist and simple design, users can enjoy discovering interesting articles. To get the most visited, most edited articles, we communicate with the MediaWiki API. In addition to the basic activities related to managing the user's account (such as changing the password, email address, deleting and creating an account), user can also create and name "playlists" with favorite articles. It will also be possible to add "like it" and comments to each article. 
-In the future, we would also like to introduce a functionality that allows users to recommend the most interesting articles.
+In the future, we would also like to introduce functionality that allows users to recommend the most interesting articles.
 
 ### Links to useful books and resources
 
+* [Sequelize API reference](https://sequelize.org/master/identifiers.html) and [manual](https://sequelize.org/master/manual/getting-started.html)
+* [Express.js API reference](https://expressjs.com/en/api.html)
 * https://docs.microsoft.com/pl-pl/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package
 * https://www.callicoder.com/node-js-express-mongodb-restful-crud-api-tutorial/
 * https://solutionchaser.com/proste-restowe-api-nodejs/
