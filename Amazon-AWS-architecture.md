@@ -35,7 +35,7 @@ The choice of AWS Lambdas was obvious to us because:
 
 Lambdas and EventBridge triggers were a perfect fit for these tasks.
 
-The two Lambdas used by this application are automatically updated by Github Workflows when the code in the respective lambda directories changes. Here are the two workflows responsible for this: [lambda downloading the data from Wikimedia](https://github.com/kpagacz/wiki-on-fire/blob/main/.github/workflows/deploy-wikimedia-lambda.yaml).
+The two Lambdas used by this application are automatically updated by Github Workflows when the code in the respective lambda directories changes. Here are the two workflows responsible for this: [lambda downloading the data from Wikimedia](https://github.com/kpagacz/wiki-on-fire/blob/main/.github/workflows/deploy-wikimedia-lambda.yaml) and [lambda processing the new items in the DynamoDB table](https://github.com/kpagacz/wiki-on-fire/blob/main/.github/workflows/update-process-viewed-lambda.yaml).
 
 ### EC2 instance
 A single EC2 instance runs the entirety of our application. The decision to limit ourselves to a single instance was motivated by almost non-existent traffic that our application will get. If we were to service a larger audience in multiple regions, then we certainly would have moved to a sharded architecture with scalable clusters but for this student project, a single instance was more than enough. Additionally, we didn't want to pay any money for this and Amazon did not offer any free tier clusters at the time of finishing this project.
